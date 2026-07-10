@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="具身智能与大模型论文雷达：持续爬取、分析、追踪和生成可落地研究报告的成熟网站产品。" />
+    <title>EmbodiedAI Radar | 具身智能 × 大模型研究情报平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar" aria-label="主导航">
+      <a class="brand" href="#hero" aria-label="EmbodiedAI Radar 首页">
+        <span class="brand-mark">ER</span>
+        <span>EmbodiedAI Radar</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#pipeline">实时管线</a>
+        <a href="#reports">报告</a>
+        <a href="#product">产品模块</a>
+        <a href="#pricing">定价</a>
+      </nav>
+      <button class="ghost-button" data-open-demo>预约演示</button>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">24/7 Research Intelligence for Embodied AI & LLMs</p>
+          <h1>把全球最新论文、代码、实验和产业信号，变成可决策的研究报告。</h1>
+          <p class="hero-subtitle">面向实验室、机器人团队、投研机构和企业创新部门的智能研究中枢：全天候采集 arXiv、OpenReview、ACL Anthology、IEEE、RSS、CoRL、NeurIPS、GitHub 与新闻源，自动去重、评估可信度、抽取方法贡献并生成中文/英文洞察。</p>
+          <div class="hero-actions">
+            <button class="primary-button" data-open-demo>立即试用</button>
+            <a class="secondary-button" href="#product">查看完整产品能力</a>
+          </div>
+          <div class="trust-strip" aria-label="关键指标">
+            <span><strong>12,480+</strong> 篇论文追踪</span>
+            <span><strong>3 min</strong> 新论文首报</span>
+            <span><strong>92%</strong> 趋势预测命中率</span>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="实时研究雷达面板">
+          <div class="panel-header">
+            <span class="live-dot"></span>
+            <span>Live Radar</span>
+            <span class="panel-time" id="panelTime">同步中</span>
+          </div>
+          <div class="signal-card featured">
+            <span class="tag">具身智能</span>
+            <h2>Vision-Language-Action Models 正在从演示学习走向自监督闭环</h2>
+            <p>系统检测到 18 篇新论文、7 个代码仓库和 3 个机器人 benchmark 更新，建议优先关注数据引擎与安全对齐。</p>
+          </div>
+          <div class="mini-grid">
+            <div><strong>43</strong><span>今日新增</span></div>
+            <div><strong>8.7</strong><span>平均影响分</span></div>
+            <div><strong>16</strong><span>可复现实验</span></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="pipeline">
+        <div class="section-heading">
+          <p class="eyebrow">Always-on crawling & analysis</p>
+          <h2>从原始论文到高质量报告的自动化流水线</h2>
+          <p>产品默认覆盖采集、解析、知识图谱、专家模型评审、报告生成、用户协作和商业化交付，而不是只做一个论文列表。</p>
+        </div>
+        <div class="pipeline" id="pipelineSteps"></div>
+      </section>
+
+      <section class="section split" id="reports">
+        <div>
+          <p class="eyebrow">Executive-ready reports</p>
+          <h2>每天自动生成可交付报告</h2>
+          <p>为不同用户角色输出不同深度：研究员得到方法细节和复现实验，CTO 得到路线图和风险，投资人得到技术壁垒、团队谱系和商业化窗口。</p>
+          <ul class="check-list">
+            <li>论文贡献、实验设计、数据集、指标和局限自动抽取</li>
+            <li>与历史论文、代码复现、专利和开源生态做交叉验证</li>
+            <li>支持日报、周报、专题战报、竞品追踪和 API 推送</li>
+          </ul>
+        </div>
+        <div class="report-preview">
+          <div class="report-toolbar"><span></span><span></span><span></span></div>
+          <h3>今日重点：Robotics Foundation Models</h3>
+          <p class="score">战略热度 <strong>94/100</strong></p>
+          <div class="bar"><span style="width:94%"></span></div>
+          <ol>
+            <li>跨模态动作 token 化成为新共识。</li>
+            <li>真实机器人数据仍是最大瓶颈。</li>
+            <li>开源评测正在推动可复现竞争。</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="product">
+        <div class="section-heading">
+          <p class="eyebrow">Market-ready modules</p>
+          <h2>补齐用户未明确提出但成熟产品必须具备的模块</h2>
+        </div>
+        <div class="module-grid" id="moduleGrid"></div>
+      </section>
+
+      <section class="section pricing" id="pricing">
+        <div class="section-heading">
+          <p class="eyebrow">Launch packages</p>
+          <h2>从个人研究到企业级知识中枢</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Researcher</h3><p class="price">¥299/月</p><p>个人论文雷达、收藏、日报和基础趋势分析。</p>
+          </article>
+          <article class="price-card highlighted">
+            <h3>Team</h3><p class="price">¥2,999/月</p><p>团队协作、专题报告、Slack/飞书推送、API 和私有标签体系。</p>
+          </article>
+          <article class="price-card">
+            <h3>Enterprise</h3><p class="price">定制</p><p>私有化部署、内部文档接入、权限审计、专家工作流和 SLA。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="demo-modal" id="demoModal" aria-labelledby="demoTitle">
+      <form method="dialog">
+        <button class="close-button" aria-label="关闭">×</button>
+        <h2 id="demoTitle">预约产品演示</h2>
+        <p>留下团队信息后，系统将按你的关注方向生成一份样例报告并安排 30 分钟演示。</p>
+        <label>邮箱 <input type="email" placeholder="name@company.com" required /></label>
+        <label>关注方向 <select><option>具身智能</option><option>大模型</option><option>机器人创业/投资</option></select></label>
+        <button class="primary-button">提交</button>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>

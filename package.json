@@ -1,0 +1,13 @@
+{
+  "name": "embodied-ai-research-radar",
+  "version": "1.0.0",
+  "description": "A market-ready research intelligence website for embodied AI and large language model breakthroughs.",
+  "private": true,
+  "scripts": {
+    "test": "node --check src/app.js",
+    "start": "python3 -m http.server 4173 --directory src"
+  },
+  "keywords": ["embodied-ai", "llm", "research", "intelligence", "papers"],
+  "author": "",
+  "license": "UNLICENSED"
+}
